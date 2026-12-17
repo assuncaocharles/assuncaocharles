@@ -32,11 +32,11 @@ Brazilian frontend engineer from Belo Horizonte, shipping for the web since 2014
 ### 📕 Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Harry Potter and the Extremely Responsible Way of Life](https://charlesassuncao.tech/blog/2026-12-15-harry-potter-and-the-extremely-responsible-way-of-life/)
+- [Harry Potter e o Jeito Extremamente Responsável de Viver](https://charlesassuncao.tech/blog/2026-12-15-harry-potter-e-o-jeito-extremamente-responsavel-de-viver/)
 - [The fun parts of coding we shouldn&#39;t forget](https://charlesassuncao.tech/blog/2026-12-13-the-fun-parts-of-coding-we-shouldnt-forget/)
 - [Right Model, Right Effort: How to Stop Overpaying Claude](https://charlesassuncao.tech/blog/2026-12-04-right-model-right-effort-how-to-stop-overpaying-claude/)
 - [AI Fluency for Builders: Delegate the Typing, Keep the Thinking](https://charlesassuncao.tech/blog/2026-12-01-ai-fluency-for-builders-delegate-the-typing-keep-the-thinking/)
-- [Evals: the test suite your prompt never had](https://charlesassuncao.tech/blog/2026-11-30-evals-the-test-suite-your-prompt-never-had/)
-- [O Engenheiro na Era da IA: Por Que o Julgamento Virou a Nova Moeda](https://charlesassuncao.tech/blog/2026-05-23-o-engenheiro-na-era-da-ia-por-que-o-julgamento-virou-a-nova-moeda/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>➜ more at <a href="https://charlesassuncao.tech/blog/">charlesassuncao.tech/blog</a> and <a href="https://dev.to/assuncaocharles">dev.to/assuncaocharles</a></sub>
